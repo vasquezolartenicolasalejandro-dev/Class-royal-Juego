@@ -28,6 +28,5 @@ class controladorArena {
             $this->vista->mostrarPersonaje($personaje);
         }
 
-        $this->vista->mostrarSeparador();
-    }
+        $this->vista->mostrarSeparador(); }
 }
