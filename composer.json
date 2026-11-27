@@ -1,0 +1,10 @@
+{
+  "name": "nicolas/ejercicio-poo",
+  "autoload": {
+    "psr-4": {
+      "App\\Model\\": "model/",
+      "App\\View\\": "view/",
+      "App\\Controller\\": "controller/"
+    }
+  }
+}
